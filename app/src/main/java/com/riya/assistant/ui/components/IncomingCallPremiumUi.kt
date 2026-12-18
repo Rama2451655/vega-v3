@@ -135,7 +135,7 @@ fun IncomingCallPremiumCard(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                text = callerSubtitle.ifBlank { "Say "answer", "reject", or "silent"" },
+                text = callerSubtitle.ifBlank { "Say \"answer\", \"reject\", or \"silent\"" },
                 style = MaterialTheme.typography.bodyMedium,
                 color = Color(0xFFCBD5E1),
                 maxLines = 1,
