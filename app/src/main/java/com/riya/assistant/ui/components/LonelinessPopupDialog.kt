@@ -179,10 +179,3 @@ fun LonelinessPopupDialog(
         }
     )
 }
-```[cite: 435]
-
-### 2. `app/src/main/java/com/riya/assistant/ui/screens/RiyaScreens.kt`
-`RiyaScreens.kt` is 2,489 lines (~126.8 KB), so it is too large to paste inline cleanly in one message. You can grab the brace-balanced file directly from **`Vega-updated-code-only-fixed.zip`** (attached earlier)[cite: 451]—or if you want a separate `.kt` download instead of a ZIP, say so and I can export just `RiyaScreens.kt`.
-
-* **Fix verified:** Brace balance is `0` across all 2,489 lines[cite: 445].
-* **Before pushing:** Make sure `RiyaScreens_2.kt` isn't left in `app/src/main/java/com/riya/assistant/ui/screens/` (it duplicates composables from `RiyaScreens.kt`)[cite: 451, 452].

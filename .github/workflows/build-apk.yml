@@ -36,6 +36,7 @@ jobs:
 
       - name: Build debug APK
         run: |
+          set -o pipefail
           # Retry only when the failure looks like a network or download problem, not a code error.
           for attempt in 1 2 3; do
             if gradle :app:assembleDebug --no-daemon --stacktrace --console=plain 2>&1 | tee build.log; then

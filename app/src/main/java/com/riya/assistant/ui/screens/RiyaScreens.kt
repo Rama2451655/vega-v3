@@ -1080,6 +1080,7 @@ private fun DashboardScreen(
                             showLonelinessPopup = false
                         }
                     )
+                }
                 val lm = lastMatch
                 if (settings.onlyOwnerVoice && settings.ownerVoiceprintCsv.isNotBlank() && lm != null) {
                     val ageMin = ((System.currentTimeMillis() - lm.atMillis) / 60_000L).toInt()
